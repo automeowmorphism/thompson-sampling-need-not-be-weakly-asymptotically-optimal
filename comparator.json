@@ -1,0 +1,6 @@
+{
+  "challenge_module": "ThompsonSamplingChallenge",
+  "solution_module": "ThompsonSampling",
+  "theorem_names": ["ThompsonSampling.thompson_sampling_not_optimal"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

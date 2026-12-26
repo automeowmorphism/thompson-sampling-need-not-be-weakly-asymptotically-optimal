@@ -1,0 +1,27 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amssymb,microtype,booktabs,enumitem}
+\usepackage[margin=1.1in]{geometry}
+\usepackage[hidelinks,pdfauthor={}]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\setlist[enumerate,1]{label=\textup{(\roman*)},leftmargin=2.2em}
+\numberwithin{equation}{section}
+\newcommand{\Z}{\mathbb Z}\newcommand{\Q}{\mathbb Q}\newcommand{\F}{\mathbb F}\newcommand{\N}{\mathbb N}
+\DeclareMathOperator{\Spin}{Spin}\DeclareMathOperator{\SO}{SO}\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\Alt}{Alt}\DeclareMathOperator{\Hom}{Hom}\DeclareMathOperator{\rk}{rank}\DeclareMathOperator{\ind}{ind}
+\newcommand{\pc}[1]{\widehat{#1}}
+\newcommand{\gen}[1]{\langle #1\rangle}
+\newcommand{\qf}[1]{\langle #1\rangle}
+\thanks{The problem was solved by two AI models, Claude Opus 5.6 of Anthropic and GPT-6.3 Astra of OpenAI. The introduction says what each contributed. Claude Opus 5.6 wrote the text and the Lean proof, and GPT-6.3 Astra wrote the Lean statement. The results have not been peer reviewed.}
+\date{December 2026}
